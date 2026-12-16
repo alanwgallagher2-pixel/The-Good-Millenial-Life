@@ -14,12 +14,23 @@ h1{font-size:6.5cqw;line-height:1.02;letter-spacing:.015em;transform:scaleX(.82)
 .copy p{font-size:1.25cqw;line-height:1.55;max-width:26.2cqw;margin:3.25cqw 0 0}
 .cta{margin-top:2.65cqw}
 @media(max-width:700px){.copy{top:auto;width:100%}h1{font-size:clamp(40px,11vw,76px);line-height:1.02}.copy p{font-size:15px;max-width:100%;margin:22px 0 0}.cta{margin-top:22px}.panel{min-height:0;padding-bottom:12px}}
+
+/* Keep the longer three-paragraph introduction comfortably inside the hero. */
+.copy p{font-size:1.12cqw;line-height:1.45;max-width:27cqw;margin:2.3cqw 0 0}
+.copy p+p{margin-top:1cqw}
+.cta{margin-top:1.8cqw}
+dialog{max-height:85svh;overflow:auto}
+@media(max-width:700px){.copy p{font-size:15px;line-height:1.6;max-width:100%;margin:22px 0 0}.copy p+p{margin-top:14px}.cta{margin-top:22px}}
 </style>
 </head>
 <body><main class="stage"><div class="shape top"></div><div class="shape orange"></div><div class="shape peach"></div>
 <section class="panel" aria-label="The Good Millenial Life landing page">
 <nav aria-label="Main navigation"><a href="#about" data-title="About">About</a><a href="#portfolio" data-title="Portfolio">Portfolio</a><a href="#team" data-title="Team">Team</a><a href="#contact" data-title="Contact">Contact</a></nav>
-<div class="copy"><h1>THE GOOD<br>MILLENIAL<br>LIFE</h1><p>At 45, life has thrown me more than a few curveballs, but I’m looking forward, not back. This is the start of my journey of recovery, reinvention and a ten-year plan to turn the ordinary into something extraordinary. One step at a time, I’m building a healthier, happier and more successful life. The best years are still ahead.</p><a class="cta" href="#about" data-title="About">See more</a></div>
+<div class="copy"><h1>THE GOOD<br>MILLENIAL<br>LIFE</h1>
+<p>At 45, life has thrown more than a few curveballs my way, but it is 2027 and I’m looking forward, not back.</p>
+<p>This is the start of my journey of recovery, reinvention and a ten-year plan to turn my life as it is into something extraordinary. It seems we millennials have had some real highs – yet in midlife, we seem to be reaching a real low in this ever-changing world. Something has got to give, and I’m choosing positivity.</p>
+<p>One step at a time, I’m building a healthier, happier, financially secure and more successful life. The best years are still ahead.</p>
+<a class="cta" href="#about" data-title="About">See more</a></div>
 <svg class="art" viewBox="0 0 760 575" role="img" aria-labelledby="art-title" xmlns="http://www.w3.org/2000/svg"><title id="art-title">Three readers in modern 1990s-inspired casual clothing, surrounded by oversized books</title>
 <path fill="#fff" d="M149 98C216 39 293 55 354 91S471 161 552 128C622 97 667 76 709 134C762 207 762 335 744 433C722 550 630 568 457 569L147 572C50 572 0 537 0 477C0 428 67 392 101 351C147 295 142 239 132 188C124 147 127 118 149 98Z"/>
 <g fill="none" stroke="#92b6ec" stroke-width="2.8" stroke-linejoin="round"><path d="M416 96H565C600 95 605 51 578 40C567 35 550 33 542 35C536 8 507 0 484 3C453 2 429 18 424 42C389 43 377 58 385 77C390 90 400 96 416 96Z"/><path d="M399 84H581M404 83V75H428V83M420 76L430 44L439 47L429 83M436 81L445 45L455 48L448 83M451 82V26H464V83M465 26H478V83M479 21H492V83M493 32H506V83M508 44L518 41L531 83M523 46L533 43L547 83M541 48L552 46L564 83M566 83V54H577V83"/></g>
@@ -49,6 +60,10 @@ h1{font-size:6.5cqw;line-height:1.02;letter-spacing:.015em;transform:scaleX(.82)
 <path fill="#445d72" d="M632 307L682 307Q700 334 686 385L673 460L681 505L667 507L657 455L661 379L645 423L611 502L596 503L620 414Q617 345 632 307Z"/><path d="M635 314Q653 321 681 314M654 319L648 350M670 322L675 348M665 375L654 399" stroke="#aaa7a5" stroke-width="1.2" fill="none"/><path fill="#17191b" d="M597 500L580 508H613L613 501M666 501L665 508H683L678 501"/>
 <path d="M581 508H613M665 508H684" stroke="#f5eee5" stroke-width="3" stroke-linecap="round"/></svg>
 </section></main>
-<dialog id="info"><h2 id="dialog-title">About</h2><p>At 45, life has thrown me more than a few curveballs, but I’m looking forward, not back. This is the start of my journey of recovery, reinvention and a ten-year plan to turn the ordinary into something extraordinary. One step at a time, I’m building a healthier, happier and more successful life. The best years are still ahead.</p><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="info"><h2 id="dialog-title">About</h2>
+<p>At 45, life has thrown more than a few curveballs my way, but it is 2027 and I’m looking forward, not back.</p>
+<p>This is the start of my journey of recovery, reinvention and a ten-year plan to turn my life as it is into something extraordinary. It seems we millennials have had some real highs – yet in midlife, we seem to be reaching a real low in this ever-changing world. Something has got to give, and I’m choosing positivity.</p>
+<p>One step at a time, I’m building a healthier, happier, financially secure and more successful life. The best years are still ahead.</p>
+<form method="dialog"><button>Close</button></form></dialog>
 <script>const modal=document.getElementById('info');document.querySelectorAll('[data-title]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('dialog-title').textContent=a.dataset.title;modal.showModal()}));modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});</script>
 </body></html>
